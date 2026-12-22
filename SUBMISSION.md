@@ -20,8 +20,6 @@ Requires Node.js 20.11 or newer. No additional setup is required.
 
 **Repository:** https://github.com/MayurKarmakar/switchon-assessment-solution
 
-**Deployed app:** https://switchon-assessment-solution-production.up.railway.app/
-
 The only added command is shown below. Run it after the existing
 "npm run build" command.
 
